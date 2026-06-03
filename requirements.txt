@@ -1,0 +1,7 @@
+streamlit
+google-generativeai
+tavily-python
+pymupdf
+pandas
+python-dotenv
+reportlab
